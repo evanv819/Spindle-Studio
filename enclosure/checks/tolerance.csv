@@ -1,0 +1,13 @@
+moving item,obstacle,min gap mm,max overlap mm^3
+tray oversize insertion,front,0.5,0.0
+cradle oversize insertion,front,0.55,0.0
+oversize key (extra .30 shelf reserve),nominal guides,0.29623,0.0
+oversize key (extra .30 shelf reserve),other adjusted key,0.525,0.0
+oversize key (extra .30 shelf reserve),cradle,0.0,0.0
+tray oversize shifted rearward 1.50,back,15.36152,0.0
+cradle oversize shifted rearward 1.50,back,12.15521,0.0
+key oversize shifted rearward 1.50,back,9.91029,0.0
+key_L oversize shifted rearward 1.50,back,9.90644,0.0
+cell oversize shifted rearward 1.50,back,14.44497,0.0
+plunger oversize shifted rearward 1.50,back,10.95,0.0
+integral front guide tails,back,8.33661,0.0

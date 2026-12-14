@@ -1,0 +1,8 @@
+part A,part B,exact solid overlap mm^3
+front,back,0
+front,plunger,0
+front,key,0
+front,key_L,0
+tray,cradle,0
+cradle,key,0
+cradle,key_L,0

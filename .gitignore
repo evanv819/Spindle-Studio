@@ -1,0 +1,14 @@
+.pio/
+.vscode/
+.DS_Store
+include/secrets.h
+__pycache__/
+include/studio_web.h
+.venv/
+.env
+.env.*
+node_modules/
+*.pyc
+*.bin
+*.elf
+*.log

@@ -1,0 +1,7 @@
+*.png binary
+*.pdf binary
+*.stl binary
+*.step -text
+*.sh text eol=lf
+src/ui/fonts/*.c linguist-generated=true
+third_party/** linguist-vendored=true
